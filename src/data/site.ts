@@ -90,8 +90,8 @@ export const testimonials = [
 ];
 
 export const services = [
-  { title: 'Ortopedista Infantil', sub: 'Traumatólogo Pediatra', img: `${IMG}/unnamed.webp`, alt: 'El Dr. Julián Ruiz, ortopedista infantil, junto a una niña en consulta' },
-  { title: 'Traumatología Deportiva', sub: 'Especialista en huesos, articulaciones, etc', img: `${IMG}/pexels-cristian-camilo-estrada-2152272341-35844187.webp`, alt: 'Corredor en plena competencia, traumatología deportiva' },
+  { id: 'infantil', title: 'Ortopedista Infantil', sub: 'Traumatólogo Pediatra', img: `${IMG}/unnamed.webp`, alt: 'El Dr. Julián Ruiz, ortopedista infantil, junto a una niña en consulta' },
+  { id: 'deportiva', title: 'Traumatología Deportiva', sub: 'Especialista en huesos, articulaciones, etc', img: `${IMG}/pexels-cristian-camilo-estrada-2152272341-35844187.webp`, alt: 'Corredor en plena competencia, traumatología deportiva' },
   { title: 'Traumatología Adultos Mayores', sub: '', img: `${IMG}/unnamed-1.webp`, alt: 'El Dr. Julián Ruiz junto a una paciente adulta mayor' },
   { title: 'Artroscopia', sub: '', img: `${IMG}/Captura-de-pantalla-2026-05-06-070746.webp`, alt: 'El Dr. Julián Ruiz en sala de operaciones antes de una artroscopia' },
 ];
