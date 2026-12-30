@@ -56,12 +56,12 @@ export const testimonials = [
 ];
 
 export const services = [
-  { title: 'Artroscopia de rodilla', sub: '', img: `${ART}/4.webp`, alt: 'Paciente con dolor de rodilla, candidata a artroscopia de rodilla' },
-  { title: 'Artroscopia de hombro', sub: '', img: `${ART}/3.webp`, alt: 'Evaluación de hombro para artroscopia de hombro' },
+  { id: 'rodilla', title: 'Artroscopia de rodilla', sub: '', img: `${ART}/4.webp`, alt: 'Paciente con dolor de rodilla, candidata a artroscopia de rodilla' },
+  { id: 'hombro', title: 'Artroscopia de hombro', sub: '', img: `${ART}/3.webp`, alt: 'Evaluación de hombro para artroscopia de hombro' },
   { title: 'Artroscopia de cadera', sub: '', img: `${ART}/2.webp`, alt: 'Paciente con dolor de cadera y zona lumbar' },
   { title: 'Artroscopia de tobillo', sub: '', img: `${ART}/1.webp`, alt: 'Persona sujetando su tobillo lesionado' },
-  { title: 'Cirugía de ligamento cruzado anterior y posterior', sub: '', img: `${ART}/5.webp`, alt: 'Ilustración de la articulación de la rodilla y sus ligamentos' },
-  { title: 'Operación de meniscos', sub: '', img: `${ART}/6.webp`, alt: 'Dolor en la rodilla por lesión de menisco' },
+  { id: 'ligamento-cruzado', title: 'Cirugía de ligamento cruzado anterior y posterior', sub: '', img: `${ART}/5.webp`, alt: 'Ilustración de la articulación de la rodilla y sus ligamentos' },
+  { id: 'meniscos', title: 'Operación de meniscos', sub: '', img: `${ART}/6.webp`, alt: 'Dolor en la rodilla por lesión de menisco' },
 ];
 
 export const recovery = [

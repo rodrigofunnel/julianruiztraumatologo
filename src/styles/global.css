@@ -248,3 +248,16 @@ em.accent {
   opacity: 1;
   transform: none;
 }
+
+/* Anclas de los sitelinks: dejan espacio para el encabezado fijo */
+section[id],
+.service[id] {
+  scroll-margin-top: 96px;
+}
+
+@media (min-width: 961px) {
+  section[id],
+  .service[id] {
+    scroll-margin-top: 136px;
+  }
+}

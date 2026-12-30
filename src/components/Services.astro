@@ -2,7 +2,7 @@
 import { services as defaultItems } from '../data/site';
 
 interface Props {
-  items?: { title: string; sub: string; img: string; alt: string }[];
+  items?: { id?: string; title: string; sub: string; img: string; alt: string }[];
   eyebrow?: string;
 }
 
@@ -11,7 +11,7 @@ const { items = defaultItems, eyebrow = 'Nuestros Servicios' } = Astro.props;
 const cols = items.length % 3 === 0 ? 3 : 4;
 ---
 
-<section class="section section--soft services">
+<section class="section section--soft services" id="servicios">
   <div class="container">
     <div class="section-head section-head--center" data-reveal>
       <span class="eyebrow">{eyebrow}</span>
@@ -21,7 +21,7 @@ const cols = items.length % 3 === 0 ? 3 : 4;
     <ul class:list={['services__grid', `services__grid--${cols}`]} data-carousel>
       {
         items.map((s, i) => (
-          <li class="service" data-reveal="zoom" style={`--delay:${(i % cols) * 90}ms`}>
+          <li class="service" id={s.id} data-reveal="zoom" style={`--delay:${(i % cols) * 90}ms`}>
             <img src={s.img} alt={s.alt} width="400" height="560" loading="lazy" decoding="async" />
             <div class="service__text">
               <h3>{s.title}</h3>

@@ -1,12 +1,13 @@
 ---
 interface Props {
   eyebrow?: string;
+  id?: string;
 }
 
-const { eyebrow = 'Servicios de traumatología' } = Astro.props;
+const { eyebrow = 'Servicios de traumatología', id } = Astro.props;
 ---
 
-<section class="section section--soft problem">
+<section class="section section--soft problem" id={id}>
   <div class="container problem__inner">
     <span class="eyebrow" data-reveal>{eyebrow}</span>
     <h2 class="problem__title" data-reveal style="--delay:60ms">

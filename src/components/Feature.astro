@@ -4,15 +4,16 @@ import CtaButton from './CtaButton.astro';
 
 interface Props {
   eyebrow: string;
+  id?: string;
   image: { src: string; alt: string; width: number; height: number };
   /** Sin location no se muestra el botón */
   location?: string;
 }
 
-const { eyebrow, image, location } = Astro.props;
+const { eyebrow, image, location, id } = Astro.props;
 ---
 
-<section class="section feature">
+<section class="section feature" id={id}>
   <div class="container feature__grid">
     <div class="feature__copy" data-reveal="left">
       <span class="eyebrow">{eyebrow}</span>
