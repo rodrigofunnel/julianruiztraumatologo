@@ -4,9 +4,10 @@ import { stats, featuredReview } from '../data/site';
 
 interface Props {
   review?: { quote: string; name: string; avatar: string };
+  patientsLabel?: string;
 }
 
-const { review = featuredReview } = Astro.props;
+const { review = featuredReview, patientsLabel } = Astro.props;
 // La primera frase de la reseña va en negrita
 const [, lead = '', rest = review.quote] = review.quote.match(/^(.+?\.)\s(.*)$/) ?? [];
 ---
@@ -20,7 +21,7 @@ const [, lead = '', rest = review.quote] = review.quote.match(/^(.+?\.)\s(.*)$/)
             <span>{s.prefix}</span>
             <span data-count={s.value} data-from={s.from}>{s.value.toLocaleString('en-US')}</span>
           </p>
-          <p class="proof__label">{s.label}</p>
+          <p class="proof__label">{(i === 0 && patientsLabel) || s.label}</p>
         </div>
       ))
     }
