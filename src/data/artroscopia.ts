@@ -4,9 +4,9 @@ const IMG = '/images/julianruiztraumatologo/imagenes';
 const ART = '/images/julianruiztraumatologo/artroscopia';
 
 export const page = {
-  title: '¿Te dijeron que necesitas artroscopia? ✦ Dr. Julián Ruiz Lima',
+  title: 'Artroscopia de Rodilla en Lima | Dr. Julián Ruiz',
   description:
-    'El Dr. Julián Ruiz ✦ miembro AANA ✦ te da un plan claro antes, durante y después. Cita al mismo día en Lima.',
+    'Artroscopia de rodilla y operación de meniscos en Lima ✦ El Dr. Julián Ruiz, miembro AANA, evalúa tu caso y te explica el costo. Cita al mismo día.',
   path: '/artroscopia',
 };
 
@@ -61,7 +61,7 @@ export const services = [
   { title: 'Artroscopia de cadera', sub: '', img: `${ART}/2.webp`, alt: 'Paciente con dolor de cadera y zona lumbar' },
   { title: 'Artroscopia de tobillo', sub: '', img: `${ART}/1.webp`, alt: 'Persona sujetando su tobillo lesionado' },
   { title: 'Cirugía de ligamento cruzado anterior y posterior', sub: '', img: `${ART}/5.webp`, alt: 'Ilustración de la articulación de la rodilla y sus ligamentos' },
-  { title: 'Operación de Menisco', sub: '', img: `${ART}/6.webp`, alt: 'Dolor en la rodilla por lesión de menisco' },
+  { title: 'Operación de meniscos', sub: '', img: `${ART}/6.webp`, alt: 'Dolor en la rodilla por lesión de menisco' },
 ];
 
 export const recovery = [
@@ -86,7 +86,7 @@ export const faqs = [
     a: 'Si tienes una resonancia reciente, tráela. Si no, no hay problema: el Dr. Ruiz evaluará tu caso y te indicará qué estudios necesitas y dónde realizarlos.',
   },
   {
-    q: '¿Por qué hay tanta diferencia de precios en artroscopia en Lima?',
+    q: '¿Por qué hay tanta diferencia de precios en artroscopia de rodilla en Lima?',
     a: 'Porque no todas incluyen lo mismo, no todos los cirujanos tienen la misma experiencia y no todas las clínicas tienen el mismo estándar. Lo que sí es igual en todos los casos es el costo de una artroscopia mal hecha: una segunda cirugía, meses adicionales de recuperación y dolor que no cede porque la reparación fue incompleta. Desde tu primera consulta con el Dr. Ruiz conoces el costo total del proceso.',
   },
   {

@@ -41,15 +41,15 @@ import {
         <span>Cirujano Ortopédico y Miembro de la Sociedad Norteamericana de Artroscopia</span>
       </Fragment>
       <Fragment slot="headline">
-        <strong>Vuelve a moverte. Artroscopia</strong> y recuperación guiada paso a paso.
+        <strong>Artroscopia de rodilla</strong> y otras articulaciones en Lima
       </Fragment>
       <Fragment slot="lead">
-        ¿Tienes indicación quirúrgica? <strong>El Dr. Julián Ruiz, cirujano ortopédico con 15 años de experiencia
-        evalúa tu caso.</strong> Antes, durante y después.
+        ¿Te indicaron una operación de rodilla, meniscos, hombro, cadera o tobillo? <strong>El Dr. Julián Ruiz,
+        cirujano ortopédico con 15 años de experiencia, evalúa tu caso.</strong> Antes, durante y después.
       </Fragment>
     </Hero>
 
-    <ProofBar review={review} />
+    <ProofBar review={review} patientsLabel="Pacientes de artroscopia" />
 
     <Problem eyebrow="Cirugía Traumatológica">
       <Fragment slot="title">Vuelve a moverte <em class="accent">como antes</em></Fragment>
@@ -80,11 +80,11 @@ import {
     <LogoStrip />
 
     <Services items={services}>
-      <Fragment slot="title">Realizamos artroscopia para <em class="accent">estas lesiones y condiciones</em></Fragment>
+      <Fragment slot="title">Cirugía de rodilla y artroscopia para <em class="accent">estas lesiones</em></Fragment>
     </Services>
 
     <Feature
-      eyebrow="Cirujano Deportivo y Pediatra"
+      eyebrow="Cirujano Deportivo y Traumatólogo Infantil"
       location="recuperacion"
       image={{
         src: media.mom,
@@ -125,6 +125,16 @@ import {
       Si tienes dudas sobre si realmente necesitas una cirugía, buscas una segunda opinión o deseas realizarla.
       <strong>Lo primero es agendar una evaluación y revisar tu caso a detalle.</strong>
     </Location>
+
+    <Problem eyebrow="Presupuesto">
+      <Fragment slot="title">Precio y costo de la <em class="accent">artroscopia de rodilla</em></Fragment>
+      <p>
+        El costo de una artroscopia de rodilla depende del diagnóstico, el procedimiento (por ejemplo, una operación de
+        meniscos), la clínica, la anestesia y los materiales.
+      </p>
+      <p><strong>Por eso el precio se define después de evaluar tu caso.</strong></p>
+      <p>Desde tu primera consulta con el Dr. Ruiz conoces el costo total del proceso.</p>
+    </Problem>
 
     <Faq items={faqs} />
 
